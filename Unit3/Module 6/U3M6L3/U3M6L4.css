@@ -1,0 +1,17 @@
+
+body {
+    font-family: Arial;
+    background-color: lightgray;
+}
+
+figure {
+    background-color: lightblue;
+    padding: 20px;
+    width: 400px;
+}
+
+figcaption {
+    background-color: lightyellow;
+    padding: 10px;
+    text-align: center;
+}
